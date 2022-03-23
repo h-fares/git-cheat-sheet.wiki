@@ -23,3 +23,8 @@ When you delete a file from working area, it still in staging area, you have als
 To delete a file from the staging area, you have two ways:
 * `git add ` that will add all existing files to the staging area (under the hood will delete the deleted file)
 * `git rm <file_name>` that will remove the delete file from the staging area
+
+
+To delete the unstaged changes: git checkout/restore <file_name> // to delete unstaged changes in certain file
+git checkout/restore . to go back to last head.
+
