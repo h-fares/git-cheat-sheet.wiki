@@ -28,3 +28,9 @@ To delete a file from the staging area, you have two ways:
 To delete the unstaged changes: git checkout/restore <file_name> // to delete unstaged changes in certain file
 git checkout/restore . to go back to last head.
 
+To delete unstaged files: `git clean -dn` to see what would deleted. `git clean -df` to delete this file
+
+
+Removing added chenges: there is two ways:
+* old one: with two commands: `git reset <added_file_name>` and then  `git checkout <added_file_name>`
+* new way: with two commands: `git restore --staged <added_file_name>` and then  `git checkout <added_file_name>`
