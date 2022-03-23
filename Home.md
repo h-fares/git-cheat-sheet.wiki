@@ -7,3 +7,11 @@ Git as course:
 1. How to install Git on your machine?
 1. Start using Git:
 Make a new project, create on file then init a git repo. Then add it and commit it.
+
+Creating Branches and switch between them.
+
+Git log: to see and check all commits and Heads
+
+Head: is the last commit in a branch.
+
+Detached Head: is when you switch to one commit. this commit will be the detached head
