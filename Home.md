@@ -34,3 +34,11 @@ To delete unstaged files: `git clean -dn` to see what would deleted. `git clean 
 Removing added chenges: there is two ways:
 * old one: with two commands: `git reset <added_file_name>` and then  `git checkout <added_file_name>`
 * new way: with two commands: `git restore --staged <added_file_name>` and then  `git checkout <added_file_name>`
+
+
+Removing commited changes: 
+* Soft remove: by running: `git reset --soft HEAD~<NUM OF steps back>` // Soft means that all files will stay in staging area.
+
+Example: If we have a release Branch, ad you forget to create a new feature branch, and committed your changes to release branch, what will you do in this case?
+
+First you go back to the last commit in release branch by ranning: `git reset --soft HEAD~1/<last_commit_id>`. Now the HEAD is pointed to the last commit, and your changes are in the staging area. So next to do is creating a new feature branch and then commit the changes to this branch and then merge it to release branch.
