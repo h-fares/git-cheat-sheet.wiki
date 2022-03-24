@@ -42,3 +42,9 @@ Removing commited changes:
 Example: If we have a release Branch, ad you forget to create a new feature branch, and committed your changes to release branch, what will you do in this case?
 
 First you go back to the last commit in release branch by ranning: `git reset --soft HEAD~1/<last_commit_id>`. Now the HEAD is pointed to the last commit, and your changes are in the staging area. So next to do is creating a new feature branch and then commit the changes to this branch and then merge it to release branch.
+
+
+
+Delete Branch: 
+* `git branch -d <Branch_name>`: delete just merged branches.
+* `git branch -D <Branch_name>`: Force to delete any branch.
