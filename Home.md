@@ -48,3 +48,7 @@ First you go back to the last commit in release branch by ranning: `git reset --
 Delete Branch: 
 * `git branch -d <Branch_name>`: delete just merged branches.
 * `git branch -D <Branch_name>`: Force to delete any branch.
+
+
+
+Adding changes to an old commit (Detached HEAD): When you checkout to another old commit and then do changes th this commit and commit all changes, you have then to create a new branch and connect this changes to this branch by running: `git branch <new-branch-name> <commit_id>`
