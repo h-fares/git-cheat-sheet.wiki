@@ -68,6 +68,13 @@ Adding changes to an old commit (Detached HEAD): When you checkout to another ol
 * `git checkout <branch_name>`: Go to branch 
 * `git merge <other_branch>`: merge branch with the other branch
 * `git rm <file_name>`: delete a file from staging area
+* `git branch -D <branch_name>`: Delete branch
 ### Undo unstaged changes (Not added changes)
-* `git checkout .`: Revert changes to the last state
-* `git restore <file_name> / .`: Revert changes to the last state
+* `git checkout .`: Revert changes to the last state (Just for tracked files)
+* `git restore <file_name> / .`: Revert changes to the last state (Just for tracked files)
+* `git clean -df`: Revert changes to the last state (Just for untracked files)
+### Undo staged changes (Added changes)
+* `git reset <file_name> / . & git checkout / restore <file_name> / .`: Removing files from staging area
+* `git restore --staged <file_name> / . & git checkout / restore <file_name> / .`: Removing files from staging area
+### Undo commited files
+* `git reset --soft HEAD~1`: Undo the latest(~1) commit.
