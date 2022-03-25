@@ -52,3 +52,22 @@ Delete Branch:
 
 
 Adding changes to an old commit (Detached HEAD): When you checkout to another old commit and then do changes th this commit and commit all changes, you have then to create a new branch and connect this changes to this branch by running: `git branch <new-branch-name> <commit_id>`
+
+
+
+## Command overview
+
+* `git --version`: Check installed Git Version
+* `git init`: create empty repository
+* `git status`: Check working directory & staging area status
+* `git add <file_name> / .`: Add single file or all files to staging area
+* `git commit -m "message"`: Create a new commit
+* `git checkout <commit_id>`: Checkout commit (detached head)
+* `git branch / switch <branch_name>`: Create a new branch without go to the new branch
+* `git checkout -b / switch -c <branch_name>`: Create new branch and direct go to it
+* `git checkout <branch_name>`: Go to branch 
+* `git merge <other_branch>`: merge branch with the other branch
+* `git rm <file_name>`: delete a file from staging area
+### Undo unstaged changes (Not added changes)
+* `git checkout .`: Revert changes to the last state
+* `git restore <file_name> / .`: Revert changes to the last state
