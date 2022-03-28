@@ -76,5 +76,25 @@ Adding changes to an old commit (Detached HEAD): When you checkout to another ol
 ### Undo staged changes (Added changes)
 * `git reset <file_name> / . & git checkout / restore <file_name> / .`: Removing files from staging area
 * `git restore --staged <file_name> / . & git checkout / restore <file_name> / .`: Removing files from staging area
-### Undo commited files
+### Undo committed files
 * `git reset --soft HEAD~1`: Undo the latest(~1) commit.
+
+
+
+
+## Diving deeper into Git
+
+### Stash:
+Is a command to save not staged changes into memory. By typing `git stash push -m "MESSAGE"` you save the changes, and they will be direct disappear. To get the changes one more time you have to run `git stash apply`. By running this command, you get the last changes.
+
+You may do more than changes and save into stash, but to go through the stashes you have always to make stash.
+Every time you get a stash from memory, you have to stash one more time.
+
+Eg: You have an unstaged file with text "First feature", and you want to save to stash. You have to run this command `git stash push -m "First feature"`. 
+
+If you want to get back your first feature stash, you have to run `git stash apply 0`. Stash 0 has always the latest stash. Now you do a second feature, and you stash it into `git stash push -m "Second feature"`. Now you can get the latest stash by running `git stash apply 0`. 
+
+If you want now to do new changes on the second feature, you have to get the first stash and do the changes. 
+
+First you go to the first feature stash `git stash apply 1`, do changes and then make a stash
+
