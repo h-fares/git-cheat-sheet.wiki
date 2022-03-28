@@ -98,3 +98,9 @@ If you want now to do new changes on the second feature, you have to get the fir
 
 First you go to the first feature stash `git stash apply 1`, do changes and then make a stash
 
+To add a stash to you project, just run `get stash pop {index}`, this will add stash to project and delete it from stash list.
+
+To just delete stash from list, run `git stash drop {index}`
+
+To delete all stashes `git stash clear`
+
