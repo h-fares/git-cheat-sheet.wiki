@@ -104,3 +104,12 @@ To just delete stash from list, run `git stash drop {index}`
 
 To delete all stashes `git stash clear`
 
+
+
+## Merge and combine branches
+
+### Merge types in Git
+#### Fast forward merging
+Let's say we have a master branch with two commits m1 and m2, from m2 we make a new feature branch and do also two commits f1 and f2. At this point, we want to merge the feature branch with the master branch. We can do fast-forward merge in this case cuz we do not have additional commits on the master branch.
+
+#### Non-Fast forward merging **_Recursive_**
