@@ -120,3 +120,11 @@ If we do a normal merge command, we will just move the Head to the last commit o
 The main idea of this type of merging, is to make a new commit that contains all changes of the feature branch and move the HEAD to this new commit.
 
 We use not fast-forward merging if we make new commits to our master branch, that not contains in feature branch.
+
+
+#### Rebase
+We can use the rebase if we have a master branch with two commits m1 and m2, from m2 we create a feature branch with two commits f1 and f2.
+
+Now we make a new commit m3 to master. We can merge now ,aster with feature using not fast-forward. Or we can make Rebase.
+
+Rebase make a new commits (f1, f2) after the commit m3. (the new f1 and f2 are copy of f1 and f2 of feature)  
