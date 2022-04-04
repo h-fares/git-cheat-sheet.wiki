@@ -112,4 +112,8 @@ To delete all stashes `git stash clear`
 #### Fast forward merging
 Let's say we have a master branch with two commits m1 and m2, from m2 we make a new feature branch and do also two commits f1 and f2. At this point, we want to merge the feature branch with the master branch. We can do fast-forward merge in this case cuz we do not have additional commits on the master branch.
 
+The Fast-Forward move the HEAD to the last commit in the feature branch.
+
+If we do a normal merge command, we will just move the Head to the last commit of the feature branch. We can capsule all commits in the feature branch and do just one commit, by running `git merge --squash feature`. This will add all new changes from feature branch to the staging area of master branch, then we have just to commit these changes. In this case, we will have just one command. 
+
 #### Non-Fast forward merging **_Recursive_**
