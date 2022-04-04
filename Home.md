@@ -132,3 +132,7 @@ Rebase make a new commits (f1, f2) after the commit m3. (the new f1 and f2 are c
 To rum this: go to feature branch and run `git rebase master`
 
 ##### NOT RECOMMENDED TO UES IT OUTSIDE YOU REPO (ONLINE PROJECTS)
+
+
+#### Cherry-pick
+This command allows us to pick one commit in feature branch (this commit should be done on files that in master branch) and then add it to master branch. Without merge the two branches with the new changes.
