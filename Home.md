@@ -117,3 +117,6 @@ The Fast-Forward move the HEAD to the last commit in the feature branch.
 If we do a normal merge command, we will just move the Head to the last commit of the feature branch. We can capsule all commits in the feature branch and do just one commit, by running `git merge --squash feature`. This will add all new changes from feature branch to the staging area of master branch, then we have just to commit these changes. In this case, we will have just one command. 
 
 #### Non-Fast forward merging **_Recursive_**
+The main idea of this type of merging, is to make a new commit that contains all changes of the feature branch and move the HEAD to this new commit.
+
+We use not fast-forward merging if we make new commits to our master branch, that not contains in feature branch.
