@@ -128,3 +128,7 @@ We can use the rebase if we have a master branch with two commits m1 and m2, fro
 Now we make a new commit m3 to master. We can merge now ,aster with feature using not fast-forward. Or we can make Rebase.
 
 Rebase make a new commits (f1, f2) after the commit m3. (the new f1 and f2 are copy of f1 and f2 of feature)  
+
+To rum this: go to feature branch and run `git rebase master`
+
+##### NOT RECOMMENDED TO UES IT OUTSIDE YOU REPO (ONLINE PROJECTS)
